@@ -11,6 +11,7 @@ A small React/Vite app for teaching Docker single-stage and multi-stage builds.
 
 ## Project files
 
+
 ```text
 docker-build-demo/
 ├── src/
